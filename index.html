@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>AutoBaku</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body{
+            background-color: #271313;
+            color: #222;
+            padding-bottom: 80px;
+        }
+        .menyu{
+            position: sticky;
+            top: 0;
+            background-color: #1b263b;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            border-bottom: 3px solid #e63946;
+        }
+        .menyu ul{
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        .menyu a{
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+        .esas{
+            width: 85%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+        .melumat{
+            position: static;
+            background-color: #cfc6b6;
+            padding: 20px;
+            border-left: 5px solid #1b263b;
+            margin-bottom: 30px;
+        }
+        .melumat h2{
+            margin-bottom: 8px;
+            font-size: 20px;
+        }
+        .basliq{
+            position: sticky;
+            top: 56px;
+            background-color: #cfc6b6;
+            padding: 10px 15px;
+            margin: 25px 0 15px 0;
+            font-size: 18px;
+        }
+        .masinlar{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .kart{
+            position: relative;
+            background-color: #cfc6b6;
+            width: 31%;
+            min-width: 260px;
+            border: 1px solid #ddd;
+        }
+        .sekil-konteyner {
+            height: 160px;
+            width: 100%;
+            background-color: #415a77;
+        }
+        .sekil-konteyner img {
+            width: 100%;
+            height: 100%;
+        }
+        .vip{
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background-color: #e63946;
+            color: white;
+            padding: 4px 10px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .yeni{
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background-color: #2a9d8f;
+            color: white;
+            padding: 4px 10px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .yazilar{
+            padding: 15px;
+        }
+        .yazilar h3{
+            margin-bottom: 6px;
+            font-size: 17px;
+        }
+        .yazilar p{
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 12px;
+        }
+        .duyme{
+            position: relative;
+            top: 2px;
+            left: 0px;
+            display: inline-block;
+            background-color: #1b263b;
+            color: white;
+            padding: 8px 14px;
+            font-size: 14px;
+        }
+        .duyme:hover{
+            background-color: #e63946;
+        }
+
+        .destek{
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #2a9d8f;
+            color: white;
+            padding: 12px 18px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menyu">
+        <div class="logo"><b>AutoBaku.az</b></div>
+        <ul>
+            <li><a href="#sedan">Sedanlar</a></li>
+            <li><a href="#suv">Yolsuzluq (SUV)</a></li>
+            <li><a href="#haqqimizda">Haqqımızda</a></li>
+        </ul>
+    </div>
+
+    <div class="esas">
+
+        <div class="melumat">
+            <h2>Günün Seçilmiş Avtomobilləri</h2>
+            <p>Aşağıdakı siyahıda yoxlanılmış və zəmanətli avtomobillərlə tanış ola bilərsiniz.</p>
+        </div>
+
+        <h2 id="sedan" class="basliq">Sedan Modelləri</h2>
+
+        <div class="masinlar">
+            <div class="kart">
+                <span class="vip">VIP ELAN</span>
+                <div class="sekil-konteyner">
+                    <img src="/image/mercedes.jpg" alt="Mercedes-Benz E-Class">
+                </div>
+                <div class="yazilar">
+                    <h3>Mercedes-Benz E-Class</h3>
+                    <p>2002-ci il - 2.7 L Dizel - Avtomat</p>
+                    <a href="#" class="duyme">Ətraflı bax</a>
+                </div>
+            </div>
+
+            <div class="kart">
+                <span class="yeni">YENİ</span>
+                <div class="sekil-konteyner">
+                    <img src="/image/camry.jpg" alt="Toyota Camry">
+                </div>
+                <div class="yazilar">
+                    <h3>Toyota Camry XV50</h3>
+                    <p>2014-cü il - 2.5 L Benzin - Avtomat</p>
+                    <a href="#" class="duyme">Ətraflı bax</a>
+                </div>
+            </div>
+
+            <div class="kart">
+                <div class="sekil-konteyner">
+                    <img src="/image/bmw.jpg" alt="BMW 5 Series">
+                </div>
+                <div class="yazilar">
+                    <h3>BMW 5 Series</h3>
+                    <p>2018-ci il - 2.0 L Benzin - Avtomat</p>
+                    <a href="#" class="duyme">Ətraflı bax</a>
+                </div>
+            </div>
+        </div>
+        <h2 id="suv" class="basliq">Yolsuzluq Avtomobilləri (SUV)</h2>
+        <div class="masinlar">
+            <div class="kart">
+                <span class="vip">VIP ELAN</span>
+                <div class="sekil-konteyner">
+                    <img src="/image/land_cruiser.jpg" alt="Toyota Land Cruiser">
+                </div>
+                <div class="yazilar">
+                    <h3>Toyota Land Cruiser</h3>
+                    <p>2016-cı il - 4.6 L Benzin - Avtomat</p>
+                    <a href="#" class="duyme">Ətraflı bax</a>
+                </div>
+            </div>
+
+            <div class="kart">
+                <div class="sekil-konteyner">
+                    <img src="/image/nissan.jpg" alt="Nissan X-Trail">
+                </div>
+                <div class="yazilar">
+                    <h3>Nissan X-Trail T30</h3>
+                    <p>2006-cı il - 2.0 L Benzin - Avtomat</p>
+                    <a href="#" class="duyme">Ətraflı bax</a>
+                </div>
+            </div>
+
+            <div class="kart">
+                <span class="yeni">ENDİRİM</span>
+                <div class="sekil-konteyner">
+                    <img src="/image/kia.jpg" alt="Kia Sorento">
+                </div>
+                <div class="yazilar">
+                    <h3>Kia Sorento</h3>
+                    <p>2015-ci il - 2.2 L Dizel - Avtomat</p>
+                    <a href="#" class="duyme">Ətraflı bax</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="haqqimizda" class="melumat" style="margin-top: 40px;">
+            <h2>Alqı-Satqı Şərtləri</h2>
+            <p>Bütün avtomobillər texniki baxışdan keçirilir. Kredit və barter mümkündür.</p>
+        </div>
+
+    </div>
+
+    <a href="" class="destek">Canlı Dəstək</a>
+
+</body>
+</html>
